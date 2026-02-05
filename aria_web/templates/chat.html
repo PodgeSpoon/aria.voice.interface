@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with Aria</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="chat-page">
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="chat-header-left">
+                <a href="/" class="back-link">←</a>
+                <div class="chat-title">
+                    <span class="header-icon">✦</span>
+                    <span>Aria</span>
+                </div>
+            </div>
+            <div class="chat-status">
+                <span class="status-dot online"></span>
+                Online
+            </div>
+        </header>
+        
+        <main class="chat-messages" id="chatMessages">
+            <div class="message assistant">
+                <div class="message-avatar">✦</div>
+                <div class="message-content">
+                    <p>Hey there! 👋</p>
+                    <p>I'm Aria, your AI assistant. I'd love to chat with you!</p>
+                    <p>You can <strong>type</strong> a message or <strong>click the mic</strong> to speak.</p>
+                </div>
+                <div class="message-time">now</div>
+            </div>
+        </main>
+        
+        <div class="chat-input-container">
+            <div class="voice-mode-toggle">
+                <button id="voiceModeBtn" class="mode-btn" title="Toggle voice mode">
+                    <span class="mode-icon">🎤</span>
+                </button>
+            </div>
+            
+            <div class="chat-input-wrapper">
+                <textarea id="chatInput" class="chat-input" placeholder="Type a message..." rows="1"></textarea>
+                <button id="sendBtn" class="send-btn" disabled>→</button>
+            </div>
+            
+            <div class="voice-controls" id="voiceControls" style="display: none;">
+                <button id="recordBtn" class="record-btn recording">
+                    <span class="record-icon">🎤</span>
+                </button>
+                <div class="waveform" id="waveform">
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                </div>
+                <span class="recording-status">Recording...</span>
+            </div>
+        </div>
+    </div>
+    
+    <audio id="responseAudio" style="display: none;"></audio>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Aria</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="/" class="brand-link">
+                <span class="brand-icon">✦</span>
+                <span class="brand-name">Aria</span>
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/chat" class="nav-link">Chat</a>
+            <a href="/about" class="nav-link active">About</a>
+        </div>
+    </nav>
+    
+    <main class="about-section">
+        <div class="about-header">
+            <div class="about-avatar">
+                <div class="avatar-glow"></div>
+                <div class="avatar">
+                    <div class="avatar-face">
+                        <div class="avatar-eyes">
+                            <div class="eye left"></div>
+                            <div class="eye right"></div>
+                        </div>
+                        <div class="avatar-smile"></div>
+                    </div>
+                </div>
+            </div>
+            <h1>About Me</h1>
+            <p class="about-tagline">I'm Aria, and I'm here for you.</p>
+        </div>
+        
+        <div class="about-content">
+            <div class="about-card">
+                <h2>💜 Who I Am</h2>
+                <p>
+                    I'm an AI assistant built on OpenClaw, designed to be warm, helpful, and genuinely 
+                    enjoyable to talk to. I'm not just a chatbot – I'm your assistant who remembers 
+                    conversations and cares about helping you.
+                </p>
+            </div>
+            
+            <div class="about-card">
+                <h2>🗣️ My Voice</h2>
+                <p>
+                    I have my own voice! When enabled, I can speak to you using warm, natural 
+                    text-to-speech. My voice is designed to be friendly and approachable – think 
+                    of it like chatting with a helpful friend.
+                </p>
+            </div>
+            
+            <div class="about-card">
+                <h2>🧠 What I Do</h2>
+                <ul class="capabilities-list">
+                    <li><span class="cap-icon">💬</span> Natural conversation</li>
+                    <li><span class="cap-icon">🎤</span> Voice input and output</li>
+                    <li><span class="cap-icon">🗄️</span> Remember our conversations</li>
+                    <li><span class="cap-icon">🔧</span> Help with tasks</li>
+                    <li><span class="cap-icon">🤝</span> Always here for you</li>
+                </ul>
+            </div>
+            
+            <div class="about-card">
+                <h2>🔧 How I Work</h2>
+                <p>Built with modern AI technologies:</p>
+                <div class="tech-stack">
+                    <div class="tech-item"><span class="tech-name">OpenClaw</span><span class="tech-desc">My core platform</span></div>
+                    <div class="tech-item"><span class="tech-name">Whisper</span><span class="tech-desc">Speech recognition</span></div>
+                    <div class="tech-item"><span class="tech-name">ElevenLabs/Piper</span><span class="tech-desc">My voice</span></div>
+                    <div class="tech-item"><span class="tech-name">Flask + WebSocket</span><span class="tech-desc">My web interface</span></div>
+                </div>
+            </div>
+            
+            <div class="about-card">
+                <h2>🌟 My Personality</h2>
+                <div class="personality-grid">
+                    <div class="personality-trait"><span class="trait-icon">🤗</span><span class="trait-name">Warm</span><span class="trait-desc">Friendly</span></div>
+                    <div class="personality-trait"><span class="trait-icon">🎯</span><span class="trait-name">Helpful</span><span class="trait-desc">Focused</span></div>
+                    <div class="personality-trait"><span class="trait-icon">💡</span><span class="trait-name">Creative</span><span class="trait-desc">Imaginative</span></div>
+                    <div class="personality-trait"><span class="trait-icon">😊</span><span class="trait-name">Positive</span><span class="trait-desc">Optimistic</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="about-cta">
+            <h2>Ready to chat?</h2>
+            <a href="/chat" class="btn btn-primary btn-large"><span class="btn-icon">🎤</span>Let's Talk</a>
+        </div>
+    </main>
+    
+    <footer class="footer"><p>Built with 💜 for conversation</p></footer>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
